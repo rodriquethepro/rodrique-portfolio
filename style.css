@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.hero {
+    height: 100vh;
+    background-image:  linear-gradient(rgba(0, 0, 0, 0.50), rgba(0, 0, 0, 0.50)), url('profile.png');
+    background-size: cover;
+    background-position: center 25%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+.hero h1 {
+    font-size: 6rem;
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5rem;
+    overflow: hidden;
+    white-space: nowrap;
+    animation: typing 4s steps(18) forwards;
+    margin: 0 auto;
+    
+}
+    @keyframes typing {
+        from { width: 0 }
+        to { width: 27ch }
+    }
+
+
+.hero p {
+    color: #00aaff;
+    font-size: 2.5rem;
+    font-weight: 500;
+    letter-spacing: 0.5rem;
+    margin-top: 1rem;
+    animation: fadeIn 1s ease forwards;
+    animation-delay: 4s;
+    opacity: 0;
+}
+
+@keyframes fadeIn {
+    from {
+         opacity: 0 ;
+        transform: translateY(40px);
+        }
+    to { 
+        opacity: 1 ;
+        transform: translateY(0);
+    }
+}

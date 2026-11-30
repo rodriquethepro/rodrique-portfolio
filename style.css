@@ -23,13 +23,13 @@
     letter-spacing: 0.5rem;
     overflow: hidden;
     white-space: nowrap;
-    animation: typing 4s steps(18) forwards;
+    animation: typing 4s steps(17) forwards;
     margin: 0 auto;
     
 }
     @keyframes typing {
         from { width: 0 }
-        to { width: 27ch }
+        to { width: 17ch }
     }
 
 
@@ -52,5 +52,38 @@
     to { 
         opacity: 1 ;
         transform: translateY(0);
+    }
+}
+
+
+@media (max-width: 768px) {
+.hero h1 {
+        font-size: 3rem;
+        letter-spacing: 0.2rem;
+        width: 100%;
+        text-align: center;
+    }
+    .hero p {
+        font-size: 1.5rem;
+        letter-spacing: 0.2rem;
+    }
+
+    @keyframes typing {
+    from {
+        width: 0;
+    }
+    to {
+        width: 100%;
+    }
+}
+}
+
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 1.8rem;
+        letter-spacing: 0.1rem;
+        width: 100%;
+        text-align: center;
     }
 }

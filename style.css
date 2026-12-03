@@ -1,89 +1,142 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5rem;
+  z-index: 100;
+ background: rgba(0, 0, 0, 0.25);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.1rem 5%;
+  
+}
+
+.logo span {
+  background: linear-gradient(90deg,  #00AFFF, #00FFFF, #8A2BE2);
+  background-clip: text;
+  color: transparent;
+  font-weight: 900;
+  font-size: 70px;
+  letter-spacing: 10px;
+  text-transform: initial;
+  -webkit-background-clip: text;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2.5rem;
+}
+
+nav ul li a {
+    background: linear-gradient(120deg,  #00AFFF, #00FFFF);
+  background-clip: text;
+  color: transparent;
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+nav ul li a:hover {
+  cursor: grab;
+}
+
 .hero {
-    height: 100vh;
-    background-image:  linear-gradient(rgba(0, 0, 0, 0.50), rgba(0, 0, 0, 0.50)), url('profile.png');
-    background-size: cover;
-    background-position: center 25%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-   
+  height: 100vh;
+  background-image:
+    linear-gradient(rgba(17, 12, 12, 0.5), rgba(0, 0, 0, 0.5)),
+    url("profile.png");
+  background-size: cover;
+  background-position: center 25%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
 .hero h1 {
-    font-size: 6rem;
-    color: white;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.5rem;
-    overflow: hidden;
-    white-space: nowrap;
-    animation: typing 4s steps(17) forwards;
-    margin: 0 auto;
-    
+  font-size: 6rem;
+  color: white;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5rem;
+  overflow: hidden;
+  white-space: nowrap;
+  animation: typing 4s steps(17) forwards;
+  margin: 0 auto;
 }
-    @keyframes typing {
-        from { width: 0 }
-        to { width: 17ch }
-    }
-
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 27ch;
+  }
+}
 
 .hero p {
-    color: #00aaff;
-    font-size: 2.5rem;
-    font-weight: 500;
-    letter-spacing: 0.5rem;
-    margin-top: 1rem;
-    animation: fadeIn 1s ease forwards;
-    animation-delay: 4s;
-    opacity: 0;
+  color: #00aaff;
+  font-size: 2.5rem;
+  font-weight: 500;
+  letter-spacing: 0.5rem;
+  margin-top: 1rem;
+  animation: fadeIn 1s ease forwards;
+  animation-delay: 4s;
+  opacity: 0;
 }
 
 @keyframes fadeIn {
-    from {
-         opacity: 0 ;
-        transform: translateY(40px);
-        }
-    to { 
-        opacity: 1 ;
-        transform: translateY(0);
-    }
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
-
 
 @media (max-width: 768px) {
-.hero h1 {
-        font-size: 3rem;
-        letter-spacing: 0.2rem;
-        width: 100%;
-        text-align: center;
-    }
-    .hero p {
-        font-size: 1.5rem;
-        letter-spacing: 0.2rem;
-    }
+  .hero h1 {
+    font-size: 3rem;
+    letter-spacing: 0.2rem;
+    width: 100%;
+    text-align: center;
+  }
 
-    @keyframes typing {
+  @keyframes typing {
     from {
-        width: 0;
+      width: 0;
     }
     to {
-        width: 100%;
+      width: 100%;
     }
+  }
 }
-}
-
 
 @media (max-width: 480px) {
-    .hero h1 {
-        font-size: 1.8rem;
-        letter-spacing: 0.1rem;
-        width: 100%;
-        text-align: center;
-    }
+  .hero h1 {
+    font-size: 1.8rem;
+    letter-spacing: 0.1rem;
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero p {
+    font-size: 1.8rem;
+    letter-spacing: 0.1rem;
+    width: 100%;
+    text-align: center;
+  }
 }

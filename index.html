@@ -223,22 +223,20 @@
 
     <div class="contact-grid">
       <!-- Contact form -->
-      <form class="contact-form" onsubmit="return false;">
-        <div class="form-row">
-          <input type="text" name="name" placeholder="Your Name" required />
-          <input type="email" name="email" placeholder="Your Email" required />
-        </div>
+      <form class="contact-form" name="contact" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="contact" />
+  <div class="form-row">
+    <input type="text" name="name" placeholder="Your Name" required />
+    <input type="email" name="email" placeholder="Your Email" required />
+  </div>
 
-        <input type="text" name="subject" placeholder="Subject" required />
+  <input type="text" name="subject" placeholder="Subject" required />
 
-        <textarea name="message" rows="6" placeholder="Write your message..." required></textarea>
+  <textarea name="message" rows="6" placeholder="Write your message..." required></textarea>
 
-        <button type="submit" class="btn contact-btn">
-          Send Message
-        </button>
+  <button type="submit" class="btn contact-btn">Send Message</button>
+</form>
 
-        
-      </form>
 
       <!-- Side card with links -->
       <div class="contact-card">
